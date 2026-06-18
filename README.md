@@ -22,3 +22,5 @@ The categorization of authors is based on personal and subjective associations.
 
 This dataset collects information on 120 constructed languages (conlangs) spanning from the 12th century to 2021.  
 Data was gathered from multiple sources, including Wikipedia, official conlang websites, and – when possible – direct correspondence with the language creators themselves.
+
+Find the dataset here: https://www.kaggle.com/datasets/agataf17/conlangs
